@@ -1,0 +1,7 @@
+{
+  "students": [
+    {"student_id": "S001", "name": "Amina Dlamini", "marks": ["80", "70", "90"]},
+    {"student_id": "S002", "name": "Lebo Mokoena", "marks": ["40", "50", "55"]},
+    {"student_id": "S003", "name": "Thabo Ncube", "marks": ["76", "82", "80"]}
+  ]
+}
